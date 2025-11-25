@@ -10,7 +10,7 @@
 
       <!-- Título -->
       <TextoAtomo size="28" weight="bold" class="titulo">
-        Agregar nota
+        Evalúa a tu profesor
       </TextoAtomo>
 
       <!-- Caja de texto -->

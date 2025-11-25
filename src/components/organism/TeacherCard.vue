@@ -113,7 +113,8 @@ export default {
 .icon-note {
   position: absolute;
   right: clamp(10px, 4vw, 20px);
-  top: clamp(10px, 3vw, 20px);
+  top: 50%;
+  transform: translateY(-50%); /* Centar verticalmente */
 }
 
 /* RESPONSIVIDAD MÓVIL */
